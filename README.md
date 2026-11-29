@@ -100,4 +100,19 @@ The following enhancements are planned for future versions:
 
 ---
 
+
+
+---
+
+## 🏆 Certification
+
+**Samsung Innovation Campus 2026 — Certificate of Achievement**
+
+<p align="center">
+  <img src="./Samsung%20Innovation%20Campus%202026%20-%20Certificate%20of%20Achievement%20-%20Haider%20Nadeem.png" alt="Samsung Innovation Campus 2026 - Certificate of Achievement - Haider Nadeem" width="650"/>
+</p>
+---
+
+*Built with ❤️ for the Samsung Innovation Campus — © 2026*
+
 *Built with ❤️ for the Samsung Innovation Campus — © 2026*
