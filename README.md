@@ -114,5 +114,3 @@ The following enhancements are planned for future versions:
 ---
 
 *Built with ❤️ for the Samsung Innovation Campus — © 2026*
-
-*Built with ❤️ for the Samsung Innovation Campus — © 2026*
